@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Minx AI</title>
+
+  <!-- Premium font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app">
+
+    <div class="header">
+      <h1>Minx AI</h1>
+      <p>Your personal intelligent assistant</p>
+    </div>
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="input-bar">
+      <input id="user-input" type="text" placeholder="Message Minx AI…" />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
